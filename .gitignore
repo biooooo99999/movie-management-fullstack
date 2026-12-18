@@ -1,0 +1,22 @@
+# Build artifacts
+target/
+build/
+**/build/
+*.war
+*.jar
+*.class
+
+# IDE & Gradle
+.idea/
+**/.idea/
+.gradle/
+**/.gradle/
+.kotlin/
+**/.kotlin/
+*.iml
+.DS_Store
+
+# Local environment & secrets
+local.properties
+**/local.properties
+movie-rest-service/src/main/resources/db.properties
